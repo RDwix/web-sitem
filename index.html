@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapsamlı Web Sitesi</title>
+    <style>
+        /* Reset ve genel stil */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #444;
+        }
+
+        nav a {
+            padding: 15px 20px;
+            color: white;
+        }
+
+        nav a:hover {
+            background-color: #666;
+        }
+
+        /* Hero */
+        .hero {
+            background: url('https://via.placeholder.com/1600x400') center/cover no-repeat;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        /* Bölüm Başlıkları */
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        /* Hakkımızda */
+        .about p {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* Hizmetler */
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .service {
+            background-color: white;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .service h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Portföy */
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .portfolio img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 3px solid #ccc;
+        }
+
+        /* İletişim */
+        .contact form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .contact label {
+            display: block;
+            margin-top: 15px;
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .contact button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #222;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: #444;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobil uyumluluk */
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Web Ajansım</h1>
+        <p>Modern Çözümler Sunuyoruz</p>
+    </header>
+
+    <nav>
+        <a href="#hero">Ana Sayfa</a>
+        <a href="#about">Hakkımızda</a>
+        <a href="#services">Hizmetler</a>
+        <a href="#portfolio">Portföy</a>
+        <a href="#contact">İletişim</a>
+    </nav>
+
+    <section class="hero" id="hero">
+        <h2>Hayalinizdeki Web Sitesi Burada Başlıyor</h2>
+    </section>
+
+    <section class="about container" id="about">
+        <h2>Hakkımızda</h2>
+        <p>2020 yılından bu yana, müşterilerimize kaliteli ve etkili web çözümleri sunmaktayız. Deneyimli ekibimizle ihtiyaçlarınıza özel tasarımlar ve yazılımlar geliştiriyoruz.</p>
+    </section>
+
+    <section class="container" id="services">
+        <h2>Hizmetlerimiz</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Web Tasarımı</h3>
+                <p>Modern ve kullanıcı dostu tasarımlar.</p>
+            </div>
+            <div class="service">
+                <h3>Yazılım Geliştirme</h3>
+                <p>Özel ihtiyaçlarınıza göre sistem çözümleri.</p>
+            </div>
+            <div class="service">
+                <h3>SEO Optimizasyonu</h3>
+                <p>Arama motorlarında görünürlüğünüzü artırın.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="portfolio">
+        <h2>Portföy</h2>
+        <div class="portfolio">
+            <img src="https://via.placeholder.com/300x200" alt="Proje 1">
+            <img src="https://via.placeholder.com/300x200" alt="Proje 2">
+            <img src="https://via.placeholder.com/300x200" alt="Proje 3">
+            <img src="https://via.placeholder.com/300x200" alt="Proje 4">
+        </div>
+    </section>
+
+    <section class="container contact" id="contact">
+        <h2>İletişim</h2>
+        <form>
+            <label for="isim">İsim:</label>
+            <input type="text" id="isim" name="isim" required>
+
+            <label for="email">E-posta:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mesaj">Mesaj:</label>
+            <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+
+            <button type="submit">Gönder</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 Web Ajansım. Tüm hakları saklıdır.
+    </footer>
+
+</body>
+</html>
